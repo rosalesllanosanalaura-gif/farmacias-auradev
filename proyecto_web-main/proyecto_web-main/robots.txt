@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://farmacias24hhuixquilucan.com.mx/sitemap.xml
